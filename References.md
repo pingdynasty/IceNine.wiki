@@ -14,4 +14,4 @@ http://www.clifford.at/icestorm/
 * https://github.com/UA3MQJ/fpga-synth/wiki
 * https://web.wpi.edu/Pubs/E-project/Available/E-project-041615-142325/unrestricted/Veilleux_Briggs_FPGA_Digital_Music_Synthesizer.pdf
 * http://www.96khz.org/htm/fpgamusicsynthesizercyclone4.htm
-* http://store.digilentinc.com/pmodoledrgb-96-x-64-rgb-oled-display-with-16-bit-color-resolution/
+* http://store.digilentinc.com/pmod-modules/
